@@ -1,0 +1,9 @@
+
+=== FOUNDER FOCUS SUMMARY ===
+Company Name: ExportTest Co
+Sector: AI
+Funding: $1,800,000
+Acquisition Status: READY
+=================================
+
+Exported on: founder_summary.txt
